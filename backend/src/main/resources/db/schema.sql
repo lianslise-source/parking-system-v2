@@ -1,0 +1,17 @@
+CREATE TABLE IF NOT EXISTS parking_space (
+    id BIGINT AUTO_INCREMENT PRIMARY KEY,
+    space_no VARCHAR(20) NOT NULL UNIQUE,
+    status TINYINT NOT NULL DEFAULT 0
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+
+CREATE TABLE IF NOT EXISTS parking_record (
+    id BIGINT AUTO_INCREMENT PRIMARY KEY,
+    plate_no VARCHAR(20) NOT NULL,
+    space_id BIGINT NOT NULL,
+    entry_time DATETIME NOT NULL,
+    exit_time DATETIME NULL,
+    duration_minutes INT NULL,
+    unit_price DECIMAL(10,2) NULL,
+    fee DECIMAL(10,2) NULL,
+    status TINYINT NOT NULL DEFAULT 0
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;

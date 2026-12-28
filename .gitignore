@@ -1,0 +1,7 @@
+.tools/
+backend/target/
+frontend/node_modules/
+frontend/dist/
+.superpowers/
+backend/*.txt
+backend/*.pid
